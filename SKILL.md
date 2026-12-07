@@ -11,7 +11,11 @@ Generic anti-slop rules make everyone sound the same. This skill makes text soun
 
 Look for a saved voice profile first: `voice-profile.md` in the project or skills folder. If it exists, use it and skip to Step 2.
 
-If not, ask for **2 to 5 samples** the user actually wrote (posts, emails, messages — not AI-assisted). Then extract a profile and show it for approval:
+If not, ask for **2 to 5 samples** the user actually wrote (posts, emails, messages — not AI-assisted).
+
+**Quick mode** (user has no samples or wants speed): use the user's own messages in this conversation as the sample, plus ask 3 questions — "Formal or casual?", "Emojis yes/no?", "Paste one post you wish you'd written." Build a provisional profile and say it will sharpen with real samples.
+
+Then extract a profile and show it for approval:
 
 ```
 # Voice profile: <name>
