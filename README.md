@@ -43,6 +43,15 @@ Remove the AI tone from this
 Learn my voice from these posts: <paste>
 ```
 
+## More founder skills
+
+- 🔥 [grill-my-idea](https://github.com/tobidcoder/grill-my-idea): Stress-test any startup idea like an investor, a customer and a CTO would, then get a scored verdict.
+- 📡 [market-pulse](https://github.com/tobidcoder/market-pulse): What people said about any topic in the last 30 days, turned into a report and content ideas. No API keys.
+- 🔁 [handoff-pro](https://github.com/tobidcoder/handoff-pro): Save your AI session so the next session, agent or teammate can resume.
+- ✂️ [lean-mode](https://github.com/tobidcoder/lean-mode): Shorter answers at three levels that never cut code, numbers or warnings.
+
+If this saved you time, a ⭐ helps others find it.
+
 ## License
 
 MIT
